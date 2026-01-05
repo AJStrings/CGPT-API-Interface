@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Sorted Tab Groups",
+  "description": "Opens an alphabetized, color-coded list of all tab groups for quick activation.",
+  "version": "0.1.0",
+  "permissions": ["tabs", "tabGroups", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Groups"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
